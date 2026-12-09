@@ -1,0 +1,81 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.directory
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files and development backups
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+main_before_*.c
+SmartHome_FULL_BACKUP.c
+
+# Log files
+*.log
+
+# Build directories and compiled files
+build/
+**/build/
+*.o
+*.a
+*.out
+*.exe
+*.bin
+*.elf
+*.map
+flasher_args.json
+
+# ESP-IDF configuration backups
+sdkconfig.old
+
+# ESP-IDF managed dependencies
+managed_components/
+/components/.idf/
+**/components/.idf/
+.espressif/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Python generated files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Language servers
+.clangd/
+.ccls-cache/
+compile_commands.json
+
+# Local IDE and workspace settings
+.vscode/
+*.user
+*.workspace
+*.suo
+*.sln.docstates
+
+# Sensitive credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.local
